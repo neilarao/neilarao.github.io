@@ -1,0 +1,49 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #ffffff;
+    color: #222222;
+}
+
+header {
+    background: #f4f4f4;
+    padding: 100px 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 52px;
+}
+
+header p {
+    font-size: 22px;
+    margin-top: 15px;
+}
+
+main {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 60px 20px;
+}
+
+section {
+    margin-bottom: 80px;
+}
+
+h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+footer {
+    background: #222222;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
