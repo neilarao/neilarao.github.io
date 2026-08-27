@@ -44,8 +44,20 @@ nav {
 }
 header {
     background: #e8eef4;
-    padding: 100px 20px;
+    padding: 120px 20px;
     text-align: center;
+}
+
+.hero {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.eyebrow {
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
 }
 
 header h1 {
@@ -53,9 +65,24 @@ header h1 {
     font-size: 64px;
 }
 
-header p {
-    font-size: 22px;
-    margin-top: 15px;
+.intro {
+    max-width: 650px;
+    margin: 25px auto 35px;
+    font-size: 21px;
+    line-height: 1.6;
+}
+
+.button {
+    display: inline-block;
+    padding: 14px 24px;
+    background: #222222;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+.button:hover {
+    opacity: 0.8;
 }
 
 main {
